@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Case Files portrait">
+  <rect width="160" height="160" fill="#1b202b"/>
+  <circle cx="80" cy="58" r="29" fill="#b8933c"/>
+  <path d="M28 145c5-34 24-51 52-51s47 17 52 51" fill="#a3211a"/>
+  <path d="M51 52c8-25 50-32 61 2-14-8-37-9-61-2z" fill="#221d15"/>
+  <circle cx="70" cy="60" r="3" fill="#221d15"/>
+  <circle cx="91" cy="60" r="3" fill="#221d15"/>
+</svg>

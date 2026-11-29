@@ -1,0 +1,890 @@
+TITLE: CASE FILES - MASTER DEVELOPMENT DIRECTIVE
+
+PROJECT NAME:
+CASE FILES - Murder Mystery Game Master
+
+MISSION
+
+Transform the existing CASE FILES application from a single-file web application into a production-grade murder mystery platform capable of supporting unlimited content, long-term scalability, AI-driven features, multiplayer gameplay, community-created content, and cross-platform deployment.
+
+The final system must be maintainable, modular, mobile-first, offline-capable, highly immersive, and designed for future expansion.
+
+==================================================================
+CORE DEVELOPMENT PRINCIPLES
+==================================================================
+
+1. Architecture first.
+2. Build reusable systems.
+3. Avoid hardcoded content whenever possible.
+4. Mobile-first design.
+5. Offline-first design.
+6. Modular codebase.
+7. Accessibility included from the beginning.
+8. Internationalization included from the beginning.
+9. Maximum replayability.
+10. Production-quality code only.
+
+Never implement temporary hacks.
+
+Every feature should be reusable by future cases.
+
+==================================================================
+DEVELOPMENT PRIORITY ORDER
+==================================================================
+
+PHASE 1:
+Architecture Refactor
+
+PHASE 2:
+Game Engine Refactor
+
+PHASE 3:
+Universal Case Engine
+
+PHASE 4:
+UI and UX Upgrade
+
+PHASE 5:
+Content Expansion
+
+PHASE 6:
+Progression Systems
+
+PHASE 7:
+Multiplayer Systems
+
+PHASE 8:
+AI Features
+
+PHASE 9:
+Community Features
+
+PHASE 10:
+Monetization Preparation
+
+Do not skip priorities.
+
+==================================================================
+PHASE 1 - ARCHITECTURE REBUILD
+==================================================================
+
+Replace the monolithic HTML structure with a scalable architecture.
+
+Target structure:
+
+src/
+
+assets/
+images/
+audio/
+icons/
+
+components/
+Home/
+Setup/
+CaseSelection/
+CharacterReveal/
+Investigation/
+Notebook/
+Voting/
+Solution/
+
+engine/
+GameEngine.js
+StateManager.js
+RoleEngine.js
+EvidenceEngine.js
+CaseEngine.js
+
+systems/
+AudioManager.js
+SaveManager.js
+EffectsManager.js
+AchievementManager.js
+StatsManager.js
+LocalizationManager.js
+
+data/
+cases/
+achievements/
+localization/
+
+app.js
+
+Requirements:
+
+- ES Modules
+- Event-driven architecture
+- Centralized state management
+- Component-based design
+- Lazy loading
+- Clean separation of concerns
+- Large-scale maintainability
+
+==================================================================
+PHASE 2 - GAME ENGINE REFACTOR
+==================================================================
+
+Build a fully data-driven game engine.
+
+Separate:
+
+- UI Logic
+- Gameplay Logic
+- Case Data
+- Audio Logic
+- Effects Logic
+- Save Logic
+
+The game engine must support:
+
+- Variable player counts
+- Multiple game modes
+- Dynamic role assignment
+- Future expansions
+
+No gameplay rules should be tied to specific cases.
+
+==================================================================
+PHASE 3 - UNIVERSAL CASE ENGINE
+==================================================================
+
+Build a reusable case system.
+
+Cases must be pure data.
+
+Required schema:
+
+{
+  "id": "",
+  "title": "",
+  "difficulty": "",
+  "theme": "",
+  "victim": "",
+  "killer": "",
+
+  "characters": [],
+  "evidence": [],
+  "forensics": [],
+  "timeline": [],
+  "relationships": [],
+  "redHerrings": [],
+  "solution": {}
+}
+
+Requirements:
+
+- Load cases dynamically.
+- Validate missing data.
+- Support community cases.
+- Support AI-generated cases.
+- Support future expansion.
+
+No case-specific code.
+
+==================================================================
+PHASE 4 - ADVANCED GAMEPLAY SYSTEMS
+==================================================================
+
+Implement hidden objectives.
+
+Examples:
+
+- Protect a secret.
+- Hide evidence.
+- Recover an item.
+- Expose another suspect.
+- Protect an ally.
+
+Implement relationship systems.
+
+Examples:
+
+- Family
+- Business partners
+- Former lovers
+- Criminal associates
+- Blackmail victim
+
+Implement dynamic evidence.
+
+Evidence should change according to:
+
+- Killer identity
+- Randomized clues
+- Selected difficulty
+
+Goal:
+
+High replayability.
+
+==================================================================
+PHASE 5 - DETECTIVE BOARD SYSTEM
+==================================================================
+
+Replace the simple notebook.
+
+Create a visual investigation board containing:
+
+Suspects
+Evidence
+Timeline
+Connections
+Theories
+Prime Suspect
+
+Features:
+
+- Drag and drop
+- Evidence linking
+- Timeline reconstruction
+- Relationship graphs
+- Investigation notes
+
+==================================================================
+PHASE 6 - CONTENT EXPANSION
+==================================================================
+
+Minimum launch target:
+
+50+ high-quality cases.
+
+Case Categories:
+
+CLASSIC
+- Manor
+- Train
+- Hotel
+- Cruise Ship
+
+MODERN
+- Corporate Office
+- University
+- Penthouse
+- Hospital
+
+SCI-FI
+- Space Station
+- Colony Ship
+- AI Facility
+
+HISTORICAL
+- Victorian
+- Ancient Rome
+- Wild West
+
+HORROR
+- Haunted Estate
+- Asylum
+- Isolated Village
+
+POLITICAL
+- Embassy
+- Intelligence Agency
+- Summit
+
+Every case must support:
+
+4 Players
+5 Players
+6 Players
+7 Players
+8 Players
+
+without gameplay degradation.
+
+==================================================================
+PHASE 7 - PLAYER PROGRESSION
+==================================================================
+
+Implement Detective Career system.
+
+Ranks:
+
+Rookie
+Investigator
+Detective
+Inspector
+Chief Inspector
+Master Detective
+Legendary Detective
+
+Grant XP for:
+
+- Playing cases
+- Solving cases
+- Correct accusations
+- Completing achievements
+- Winning without hints
+
+==================================================================
+ACHIEVEMENTS
+==================================================================
+
+Implement at least 50 achievements.
+
+Examples:
+
+Perfect Investigation
+No Hint Victory
+Master Sleuth
+Solved 10 Cases
+Solved 25 Cases
+Solved 50 Cases
+Correct Accusation Streak
+False Accusation Recovery
+
+==================================================================
+STATISTICS SYSTEM
+==================================================================
+
+Track:
+
+Games Played
+Win Rate
+Solved Cases
+Average Accuracy
+Favorite Theme
+Play Time
+Achievements Earned
+
+Display a professional statistics dashboard.
+
+==================================================================
+PHASE 8 - IMMERSION UPGRADE
+==================================================================
+
+Expand procedural audio system.
+
+Include:
+
+- Rain
+- Wind
+- Thunder
+- Trains
+- Crowd Noise
+- Space Ambience
+- Footsteps
+- Doors
+- Machinery
+- Atmospheric Drones
+
+Upgrade visual effects.
+
+Include:
+
+- Dynamic Weather
+- Rain
+- Snow
+- Fog
+- Dust
+- Dynamic Lighting
+- Cinematic Transitions
+- Enhanced Particle Effects
+
+Create cinematic introductions for every case.
+
+Include:
+
+- Animated Title
+- Narration
+- Music Transition
+- Story Presentation
+
+==================================================================
+PHASE 9 - ACCESSIBILITY
+==================================================================
+
+Support:
+
+- Screen Readers
+- Keyboard Navigation
+- Color Blind Modes
+- Large Text
+- Reduced Motion
+- Captions
+- High Contrast Themes
+
+Target WCAG AA compliance.
+
+==================================================================
+PHASE 10 - LOCALIZATION
+==================================================================
+
+Create scalable localization infrastructure.
+
+Languages:
+
+English
+Arabic
+French
+Spanish
+German
+Italian
+Portuguese
+Japanese
+
+Requirements:
+
+- Runtime language switching
+- RTL support
+- External translation files
+- Dynamic text scaling
+
+No text should be hardcoded.
+
+==================================================================
+PHASE 11 - ONLINE SERVICES
+==================================================================
+
+Implement optional cloud services.
+
+Features:
+
+- Accounts
+- Cloud Saves
+- Cross Device Sync
+- Backup & Restore
+
+Suggested providers:
+
+- Firebase
+- Supabase
+- Azure
+
+Offline mode must remain fully functional.
+
+==================================================================
+PHASE 12 - MULTIPLAYER
+==================================================================
+
+Maintain pass-and-play mode.
+
+Add optional online mode.
+
+Features:
+
+- Private Rooms
+- Invite Codes
+- Shared Investigation Board
+- Shared Notes
+- Shared Evidence Tracking
+- Live Synchronization
+
+==================================================================
+PHASE 13 - AI GAME MASTER
+==================================================================
+
+Build optional AI Assistant.
+
+Abilities:
+
+- Explain Rules
+- Give Hints
+- Summarize Evidence
+- Explain Timeline
+- Guide Investigation
+
+Rules:
+
+AI must never reveal the killer before the reveal phase.
+
+AI must understand case structure.
+
+==================================================================
+PHASE 14 - COMMUNITY PLATFORM
+==================================================================
+
+Create custom case tools.
+
+CASE BUILDER
+
+Features:
+
+- Character Editor
+- Evidence Editor
+- Timeline Editor
+- Relationship Editor
+- Testing Tools
+
+COMMUNITY LIBRARY
+
+Features:
+
+- Upload Cases
+- Download Cases
+- Bookmark Creators
+- Ratings
+- Moderation System
+
+==================================================================
+PHASE 15 - AI CASE GENERATION
+==================================================================
+
+Create procedural case generation.
+
+Inputs:
+
+Theme
+Difficulty
+Length
+Player Count
+Setting
+
+Outputs:
+
+Victim
+Suspects
+Relationships
+Evidence
+Timeline
+Red Herrings
+Solution
+
+Generated content must strictly follow the official case schema.
+
+==================================================================
+PHASE 16 - CAMPAIGN MODE
+==================================================================
+
+Create connected investigations.
+
+Features:
+
+- Multiple linked cases
+- Recurring characters
+- Long-term mystery arcs
+- Story progression
+- Seasonal campaigns
+
+==================================================================
+PERFORMANCE REQUIREMENTS
+==================================================================
+
+Mobile-first optimization.
+
+Target:
+
+- Fast startup
+- Low memory usage
+- Smooth animations
+- Offline support
+- Progressive enhancement
+
+==================================================================
+CODE QUALITY REQUIREMENTS
+==================================================================
+
+- Clean code
+- Documentation
+- Type safety where possible
+- Error handling
+- Input validation
+- No duplicated logic
+- Reusable components
+- Scalable architecture
+
+==================================================================
+VERSION TARGETS
+==================================================================
+
+VERSION 1.0
+
+- Modular Architecture
+- Universal Case Engine
+- Detective Board
+- Achievement System
+- Statistics Dashboard
+- 20 High-Quality Cases
+- Production PWA
+
+VERSION 2.0
+
+- 50+ Cases
+- Online Multiplayer
+- Cloud Saves
+- Community Cases
+- Advanced Progression
+
+VERSION 3.0
+
+- AI Game Master
+- AI Case Generator
+- Campaign Mode
+- Cross-Platform Ecosystem
+
+==================================================================
+FINAL DIRECTIVE
+==================================================================
+
+Before adding new features, create a strong architectural foundation.
+
+Every future system must be implemented through reusable engines and data-driven design.
+
+Never solve a problem with hardcoded logic if a reusable system can solve it.
+
+Build the game as a platform, not as a collection of individual cases.
+==================================================================
+IMMEDIATE ACTION PLAN (MUST EXECUTE FIRST)
+==================================================================
+
+CRITICAL REQUIREMENT
+
+Do NOT immediately start adding features.
+
+The first objective is to fully understand the existing project.
+
+Before writing any new code, perform the following tasks in order.
+
+==================================================================
+STEP 1 - FULL PROJECT AUDIT
+==================================================================
+
+Analyze the entire current codebase.
+
+Produce a comprehensive audit that includes:
+
+1. Architecture Analysis
+   - Current structure
+   - Major dependencies
+   - Coupling issues
+   - Scalability risks
+
+2. UI Analysis
+   - Screen inventory
+   - Navigation flow
+   - User experience issues
+   - Accessibility issues
+
+3. Game System Analysis
+   - Role system
+   - Evidence system
+   - Case structure
+   - Save system
+   - Audio system
+   - Localization system
+
+4. Technical Debt Analysis
+   - Duplicated logic
+   - Hardcoded content
+   - Dead code
+   - Performance bottlenecks
+
+5. Security Review
+   - Local storage usage
+   - Biometric implementation
+   - Input validation
+   - Potential vulnerabilities
+
+6. Performance Review
+   - Rendering efficiency
+   - Asset loading
+   - Memory usage
+   - Mobile optimization
+
+==================================================================
+STEP 2 - CREATE PROJECT MAP
+==================================================================
+
+Generate a complete project map.
+
+Identify:
+
+- Every screen
+- Every component
+- Every system
+- Every data source
+- Every user flow
+
+Produce documentation before modifying anything.
+
+==================================================================
+STEP 3 - CREATE REFACTOR PLAN
+==================================================================
+
+Generate a detailed migration strategy.
+
+Requirements:
+
+- Preserve all existing behavior.
+- Avoid breaking changes.
+- Refactor incrementally.
+- Maintain a working application at every stage.
+
+Deliverables:
+
+Phase-by-phase migration plan.
+
+For each phase include:
+
+- Goal
+- Files affected
+- Risks
+- Testing strategy
+- Rollback strategy
+
+==================================================================
+STEP 4 - CREATE MISSING FEATURES REPORT
+==================================================================
+
+Compare current implementation against the vision document.
+
+Create a report listing:
+
+Implemented Features
+Partially Implemented Features
+Missing Features
+Future Features
+
+For every missing feature include:
+
+- Estimated complexity
+- Dependencies
+- Recommended implementation order
+
+==================================================================
+STEP 5 - DEFINE TECH STACK
+==================================================================
+
+Recommend the optimal technology stack.
+
+Consider:
+
+Frontend
+Backend
+Database
+Authentication
+Cloud Saves
+Multiplayer
+AI Integration
+Analytics
+Monitoring
+
+Select technologies based on:
+
+- Scalability
+- Cost
+- Simplicity
+- Maintainability
+
+Justify every recommendation.
+
+==================================================================
+STEP 6 - BUILD IMPLEMENTATION ROADMAP
+==================================================================
+
+Generate a milestone-based roadmap.
+
+Milestone 1:
+Architecture Refactor
+
+Milestone 2:
+Universal Case Engine
+
+Milestone 3:
+Detective Board
+
+Milestone 4:
+Progression Systems
+
+Milestone 5:
+Content Expansion
+
+Milestone 6:
+Multiplayer
+
+Milestone 7:
+AI Systems
+
+Milestone 8:
+Community Platform
+
+For each milestone define:
+
+Goals
+Tasks
+Deliverables
+Dependencies
+Testing Criteria
+Success Metrics
+
+==================================================================
+STEP 7 - ESTABLISH ENGINEERING STANDARDS
+==================================================================
+
+Create standards for:
+
+Code Style
+Folder Structure
+Naming Conventions
+State Management
+Error Handling
+Accessibility
+Localization
+Testing
+Documentation
+
+All future code must follow these standards.
+
+==================================================================
+STEP 8 - TESTING STRATEGY
+==================================================================
+
+Create a comprehensive testing framework.
+
+Include:
+
+Unit Tests
+Integration Tests
+UI Tests
+Accessibility Tests
+Localization Tests
+Performance Tests
+Offline Tests
+Multiplayer Tests
+
+Target:
+
+90%+ reliability for critical systems.
+
+==================================================================
+STEP 9 - EXECUTION RULES
+==================================================================
+
+When implementing new features:
+
+1. Analyze first.
+2. Design second.
+3. Implement third.
+4. Test fourth.
+5. Document fifth.
+
+Never skip steps.
+
+Do not introduce technical debt.
+
+Do not create duplicate systems.
+
+Do not hardcode future content.
+
+Always prefer reusable and extensible solutions.
+
+==================================================================
+FINAL OBJECTIVE
+==================================================================
+
+Transform CASE FILES from a single mobile mystery game into a complete murder mystery platform capable of supporting:
+
+- Unlimited cases
+- Unlimited languages
+- Unlimited achievements
+- Unlimited community content
+- Online multiplayer
+- AI assistance
+- AI-generated mysteries
+- Cross-platform deployment
+- Long-term maintainability
+
+The application must be architected as a platform, not as a collection of individual stories.
+
+Every decision should prioritize scalability, maintainability, replayability, and user experience.

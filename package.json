@@ -1,0 +1,17 @@
+{
+  "name": "case-files",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "check:secure-content": "node tools/assert-secure-content.mjs",
+    "check:offline-assets": "node tools/assert-offline-assets.mjs",
+    "generate-card-seed": "node tools/generate-card-seed.mjs",
+    "check:public-contract": "tsc --noEmit",
+    "check:all": "npm run check && npm run check:public-contract && npm run check:secure-content && npm run check:offline-assets"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
